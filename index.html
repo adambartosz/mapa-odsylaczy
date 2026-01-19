@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Adam, Bartosz">
+    <meta name="robots" content="follow, index">
+    <title>Mapa odsyłaczy</title>
+    <style>
+        * {
+            overflow: hidden;
+        }
+
+        html {
+            background-image: radial-gradient(circle, white, #5ff, green);
+            text-align: center;
+            max-width: 110%;
+        }
+
+        #menu {
+            position: fixed;
+            top: 0;
+            left: -23%;
+            width: 20%;
+            height: 100%;
+            background: #ccc;
+
+            transition: left 0.4s ease;
+        }
+
+        #pokaz:hover {
+            cursor: pointer;
+        }
+
+        #pokaz {
+            font-size: 200%;
+            width: 6em;
+            margin-left: auto;
+            margin-right: auto;
+            border: 2px solid black;
+            border-radius: 5px;
+            background-color: cornsilk;
+        }
+
+        #zamknij {
+            cursor: pointer;
+            font-size: 20px;
+            padding: 10px;
+            text-align: right;
+            background-color: black;
+            color: white;
+            float: right;
+            width: 1ex;
+            border-radius: 2px;
+
+        }
+
+        #menu {
+            text-align: left;
+            padding-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <p
+        style="background-color: black; color: white; border: 3px groove white; border-radius: 5px; width: 40vh;  margin-left: auto; margin-right: auto;">
+        Interaktywny układ
+        okresowy pierwiastków chemicznych</p>
+    <img src="Układ_okresowy.png" usemap="#image-map" style="border: 2px solid black" alt="Obrazek się nie załadował"
+        width="1036" height="562">
+
+    <map name="image-map">
+        <area target="_blank" alt="Wodor" title="Wodor" href="https://pl.wikipedia.org/wiki/Wod%C3%B3r"
+            coords="7,7,60,58" shape="rect">
+
+        <area target="_blank" alt="Hel" title="Hel" href="https://pl.wikipedia.org/wiki/Hel_(pierwiastek)"
+            coords="978,6,1029,60" shape="rect">
+
+        <area target="_blank" alt="Lit" title="Lit" href="https://pl.wikipedia.org/wiki/Lit" coords="9,60,59,113"
+            shape="rect">
+
+        <area target="_blank" alt="Beryl" title="Beryl" href="https://pl.wikipedia.org/wiki/Beryl_(pierwiastek)"
+            coords="63,62,115,115" shape="rect">
+
+        <area target="_blank" alt="Bor" title="Bor" href="https://pl.wikipedia.org/wiki/Bor" coords="702,64,756,113"
+            shape="rect">
+
+        <area target="_blank" alt="Wegiel" title="Wegiel" href="https://pl.wikipedia.org/wiki/W%C4%99giel_(pierwiastek)"
+            coords="761,62,811,112" shape="rect">
+
+        <area target="_blank" alt="Azot" title="Azot" href="https://pl.wikipedia.org/wiki/Azot" coords="814,61,861,116"
+            shape="rect">
+
+        <area target="_blank" alt="Tlen" title="Tlen" href="https://pl.wikipedia.org/wiki/Tlen" coords="867,61,918,113"
+            shape="rect">
+
+        <area target="_blank" alt="Fluor" title="Fluor" href="https://pl.wikipedia.org/wiki/Fluor"
+            coords="925,61,974,110" shape="rect">
+
+        <area target="_blank" alt="Neon" title="Neon" href="https://pl.wikipedia.org/wiki/Neon_(pierwiastek)"
+            coords="977,63,1029,115" shape="rect">
+
+        <area target="_blank" alt="Sod" title="Sod" href="https://pl.wikipedia.org/wiki/S%C3%B3d" coords="8,115,58,168"
+            shape="rect">
+
+        <area target="_blank" alt="Magnez" title="Magnez" href="https://pl.wikipedia.org/wiki/Magnez"
+            coords="62,116,116,170" shape="rect">
+
+        <area target="_blank" alt="Glin" title="Glin" href="https://pl.wikipedia.org/wiki/Glin" coords="704,118,753,168"
+            shape="rect">
+
+        <area target="_blank" alt="Krzem" title="Krzem" href="https://pl.wikipedia.org/wiki/Krzem"
+            coords="760,119,809,166" shape="rect">
+
+        <area target="_blank" alt="Fosfor" title="Fosfor" href="https://pl.wikipedia.org/wiki/Fosfor"
+            coords="817,120,862,167" shape="rect">
+
+        <area target="_blank" alt="Siarka" title="Siarka" href="https://pl.wikipedia.org/wiki/Siarka"
+            coords="869,118,917,169" shape="rect">
+
+        <area target="_blank" alt="Chlor" title="Chlor" href="https://pl.wikipedia.org/wiki/Chlor"
+            coords="921,116,976,168" shape="rect">
+
+        <area target="_blank" alt="Argon" title="Argon" href="https://pl.wikipedia.org/wiki/Argon"
+            coords="980,117,1029,170" shape="rect">
+        <area target="_blank" alt="Potas" title="Potas" href="https://pl.wikipedia.org/wiki/Potas"
+            coords="11,170,61,225" shape="rect">
+
+        <area target="_blank" alt="Wapn" title="Wapn" href="https://pl.wikipedia.org/wiki/Wap%C5%84"
+            coords="63,172,113,225" shape="rect">
+
+        <area target="_blank" alt="Skand" title="Skand" href="https://pl.wikipedia.org/wiki/Skand"
+            coords="120,172,173,223" shape="rect">
+
+        <area target="_blank" alt="Tytan" title="Tytan" href="https://pl.wikipedia.org/wiki/Tytan_(pierwiastek)"
+            coords="212,172,258,223" shape="rect">
+
+        <area target="_blank" alt="Wanad" title="Wanad" href="https://pl.wikipedia.org/wiki/Wanad"
+            coords="263,171,312,221" shape="rect">
+
+        <area target="_blank" alt="Chrom" title="Chrom" href="https://pl.wikipedia.org/wiki/Chrom"
+            coords="317,175,369,224" shape="rect">
+
+        <area target="_blank" alt="Mangan" title="Mangan" href="https://pl.wikipedia.org/wiki/Mangan"
+            coords="374,171,424,226" shape="rect">
+
+        <area target="_blank" alt="Zelazo" title="Zelazo" href="https://pl.wikipedia.org/wiki/%C5%BBelazo"
+            coords="430,173,479,224" shape="rect">
+
+        <area target="_blank" alt="Kobalt" title="Kobalt" href="https://pl.wikipedia.org/wiki/Kobalt"
+            coords="485,173,536,224" shape="rect">
+
+        <area target="_blank" alt="Nikiel" title="Nikiel" href="https://pl.wikipedia.org/wiki/Nikiel"
+            coords="539,173,589,224" shape="rect">
+
+        <area target="_blank" alt="Miedz" title="Miedz" href="https://pl.wikipedia.org/wiki/Mied%C5%BA"
+            coords="594,171,644,224" shape="rect">
+
+        <area target="_blank" alt="Cynk" title="Cynk" href="https://pl.wikipedia.org/wiki/Cynk" coords="649,171,701,224"
+            shape="rect">
+
+        <area target="_blank" alt="Gal" title="Gal" href="https://pl.wikipedia.org/wiki/Gal" coords="706,172,755,224"
+            shape="rect">
+
+        <area target="_blank" alt="German" title="German" href="https://pl.wikipedia.org/wiki/German"
+            coords="762,171,809,224" shape="rect">
+
+        <area target="_blank" alt="Arsen" title="Arsen" href="https://pl.wikipedia.org/wiki/Arsen"
+            coords="812,172,865,221" shape="rect">
+
+        <area target="_blank" alt="Selen" title="Selen" href="https://pl.wikipedia.org/wiki/Selen"
+            coords="870,174,920,223" shape="rect">
+
+        <area target="_blank" alt="Brom" title="Brom" href="https://pl.wikipedia.org/wiki/Brom" coords="926,174,976,222"
+            shape="rect">
+
+        <area target="_blank" alt="Krypton" title="Krypton" href="https://pl.wikipedia.org/wiki/Krypton"
+            coords="978,173,1033,223" shape="rect">
+
+        <area target="_blank" alt="Rubid" title="Rubid" href="https://pl.wikipedia.org/wiki/Rubid" coords="9,229,60,282"
+            shape="rect">
+
+        <area target="_blank" alt="Stront" title="Stront" href="https://pl.wikipedia.org/wiki/Stront"
+            coords="62,229,114,283" shape="rect">
+
+        <area target="_blank" alt="Itr" title="Itr" href="https://pl.wikipedia.org/wiki/Itr" coords="117,228,172,280"
+            shape="rect">
+
+        <area target="_blank" alt="Cyrkon" title="Cyrkon" href="https://pl.wikipedia.org/wiki/Cyrkon_(pierwiastek)"
+            coords="207,228,259,282" shape="rect">
+
+        <area target="_blank" alt="Niob" title="Niob" href="https://pl.wikipedia.org/wiki/Niob" coords="264,227,313,282"
+            shape="rect">
+
+        <area target="_blank" alt="Molibden" title="Molibden" href="https://pl.wikipedia.org/wiki/Molibden"
+            coords="318,226,368,281" shape="rect">
+
+        <area target="_blank" alt="Technet" title="Technet" href="https://pl.wikipedia.org/wiki/Technet"
+            coords="371,231,426,281" shape="rect">
+
+        <area target="_blank" alt="Ruten" title="Ruten" href="https://pl.wikipedia.org/wiki/Ruten"
+            coords="431,229,481,282" shape="rect">
+
+        <area target="_blank" alt="Rod" title="Rod" href="https://pl.wikipedia.org/wiki/Rod_(pierwiastek)"
+            coords="486,228,536,281" shape="rect">
+
+        <area target="_blank" alt="Pallad" title="Pallad" href="https://pl.wikipedia.org/wiki/Pallad"
+            coords="539,226,589,278" shape="rect">
+
+        <area target="_blank" alt="Srebro" title="Srebro" href="https://pl.wikipedia.org/wiki/Srebro"
+            coords="592,229,644,278" shape="rect">
+
+        <area target="_blank" alt="Kadm" title="Kadm" href="https://pl.wikipedia.org/wiki/Kadm" coords="651,228,700,276"
+            shape="rect">
+
+        <area target="_blank" alt="Ind" title="Ind" href="https://pl.wikipedia.org/wiki/Ind" coords="705,231,756,282"
+            shape="rect">
+
+        <area target="_blank" alt="Cyna" title="Cyna" href="https://pl.wikipedia.org/wiki/Cyna" coords="761,227,808,279"
+            shape="rect">
+
+        <area target="_blank" alt="Antymon" title="Antymon" href="https://pl.wikipedia.org/wiki/Antymon"
+            coords="814,228,865,280" shape="rect">
+
+        <area target="_blank" alt="Tellur" title="Tellur" href="https://pl.wikipedia.org/wiki/Tellur"
+            coords="870,228,920,282" shape="rect">
+
+        <area target="_blank" alt="Jod" title="Jod" href="https://pl.wikipedia.org/wiki/Jod" coords="924,225,975,279"
+            shape="rect">
+
+        <area target="_blank" alt="Ksenon" title="Ksenon" href="https://pl.wikipedia.org/wiki/Ksenon"
+            coords="979,227,1034,280" shape="rect">
+        <area target="_blank" alt="Cez" title="Cez" href="https://pl.wikipedia.org/wiki/Cez" coords="11,286,61,336"
+            shape="rect">
+
+        <area target="_blank" alt="Bar" title="Bar" href="https://pl.wikipedia.org/wiki/Bar_(pierwiastek)"
+            coords="64,287,115,337" shape="rect">
+
+        <area target="_blank" alt="Lantan" title="Lantan" href="https://pl.wikipedia.org/wiki/Lantan"
+            coords="119,281,174,334" shape="rect">
+
+        <area target="_blank" alt="Cer" title="Cer" href="https://pl.wikipedia.org/wiki/Cer" coords="209,448,261,496"
+            shape="rect">
+
+        <area target="_blank" alt="Prazeodym" title="Prazeodym" href="https://pl.wikipedia.org/wiki/Prazeodym"
+            coords="264,444,313,499" shape="rect">
+
+        <area target="_blank" alt="Neodym" title="Neodym" href="https://pl.wikipedia.org/wiki/Neodym"
+            coords="317,447,369,498" shape="rect">
+
+        <area target="_blank" alt="Promet" title="Promet" href="https://pl.wikipedia.org/wiki/Promet"
+            coords="372,443,425,498" shape="rect">
+
+        <area target="_blank" alt="Samar" title="Samar" href="https://pl.wikipedia.org/wiki/Samar"
+            coords="429,445,478,501" shape="rect">
+
+        <area target="_blank" alt="Europ" title="Europ" href="https://pl.wikipedia.org/wiki/Europ"
+            coords="483,445,529,497" shape="rect">
+
+        <area target="_blank" alt="Gadolin" title="Gadolin" href="https://pl.wikipedia.org/wiki/Gadolin"
+            coords="537,444,589,501" shape="rect">
+
+        <area target="_blank" alt="Terb" title="Terb" href="https://pl.wikipedia.org/wiki/Terb" coords="594,447,642,500"
+            shape="rect">
+
+        <area target="_blank" alt="Dysproz" title="Dysproz" href="https://pl.wikipedia.org/wiki/Dysproz"
+            coords="646,446,697,499" shape="rect">
+
+        <area target="_blank" alt="Holm" title="Holm" href="https://pl.wikipedia.org/wiki/Holm_(pierwiastek)"
+            coords="700,445,754,498" shape="rect">
+
+        <area target="_blank" alt="Erb" title="Erb" href="https://pl.wikipedia.org/wiki/Erb" coords="760,446,808,499"
+            shape="rect">
+
+        <area target="_blank" alt="Tul" title="Tul" href="https://pl.wikipedia.org/wiki/Tul" coords="813,446,863,500"
+            shape="rect">
+
+        <area target="_blank" alt="Iterb" title="Iterb" href="https://pl.wikipedia.org/wiki/Iterb"
+            coords="866,444,919,498" shape="rect">
+
+        <area target="_blank" alt="Lutet" title="Lutet" href="https://pl.wikipedia.org/wiki/Lutet"
+            coords="926,446,972,500" shape="rect">
+
+        <area target="_blank" alt="Hafn" title="Hafn" href="https://pl.wikipedia.org/wiki/Hafn" coords="209,286,258,335"
+            shape="rect">
+
+        <area target="_blank" alt="Tantal" title="Tantal" href="https://pl.wikipedia.org/wiki/Tantal_(pierwiastek)"
+            coords="263,285,315,335" shape="rect">
+
+        <area target="_blank" alt="Wolfram" title="Wolfram" href="https://pl.wikipedia.org/wiki/Wolfram"
+            coords="318,285,365,333" shape="rect">
+
+        <area target="_blank" alt="Ren" title="Ren" href="https://pl.wikipedia.org/wiki/Ren" coords="371,286,425,334"
+            shape="rect">
+
+        <area target="_blank" alt="Osm" title="Osm" href="https://pl.wikipedia.org/wiki/Osm" coords="431,283,480,337"
+            shape="rect">
+
+        <area target="_blank" alt="Iryd" title="Iryd" href="https://pl.wikipedia.org/wiki/Iryd" coords="485,283,535,335"
+            shape="rect">
+
+        <area target="_blank" alt="Platyna" title="Platyna" href="https://pl.wikipedia.org/wiki/Platyna"
+            coords="539,282,590,335" shape="rect">
+
+        <area target="_blank" alt="Zloto" title="Zloto" href="https://pl.wikipedia.org/wiki/Z%C5%82oto"
+            coords="595,282,643,336" shape="rect">
+
+        <area target="_blank" alt="Rtec" title="Rtec" href="https://pl.wikipedia.org/wiki/Rt%C4%99%C4%87"
+            coords="649,285,698,336" shape="rect">
+
+        <area target="_blank" alt="Tal" title="Tal" href="https://pl.wikipedia.org/wiki/Tal" coords="706,284,754,333"
+            shape="rect">
+
+        <area target="_blank" alt="Olow" title="Olow" href="https://pl.wikipedia.org/wiki/O%C5%82%C3%B3w"
+            coords="757,282,808,336" shape="rect">
+
+        <area target="_blank" alt="Bizmut" title="Bizmut" href="https://pl.wikipedia.org/wiki/Bizmut"
+            coords="816,283,865,335" shape="rect">
+
+        <area target="_blank" alt="Polon" title="Polon" href="https://pl.wikipedia.org/wiki/Polon"
+            coords="868,286,919,336" shape="rect">
+
+        <area target="_blank" alt="Astat" title="Astat" href="https://pl.wikipedia.org/wiki/Astat"
+            coords="925,283,973,338" shape="rect">
+
+        <area target="_blank" alt="Radon" title="Radon" href="https://pl.wikipedia.org/wiki/Radon"
+            coords="979,284,1030,335" shape="rect">
+
+        <area target="_blank" alt="Frans" title="Frans" href="https://pl.wikipedia.org/wiki/Frans" coords="8,338,61,390"
+            shape="rect">
+
+        <area target="_blank" alt="Rad" title="Rad" href="https://pl.wikipedia.org/wiki/Rad_(pierwiastek)"
+            coords="65,340,114,393" shape="rect">
+
+        <area target="_blank" alt="Aktyn" title="Aktyn" href="https://pl.wikipedia.org/wiki/Aktyn"
+            coords="119,336,174,393" shape="rect">
+
+        <area target="_blank" alt="Tor" title="Tor" href="https://pl.wikipedia.org/wiki/Tor_(pierwiastek)"
+            coords="209,501,261,553" shape="rect">
+
+        <area target="_blank" alt="Protaktyn" title="Prootaktyn" href="https://pl.wikipedia.org/wiki/Protaktyn"
+            coords="265,503,314,550" shape="rect">
+
+        <area target="_blank" alt="Uran" title="Uran" href="https://pl.wikipedia.org/wiki/Uran_(pierwiastek)"
+            coords="319,503,370,553" shape="rect">
+
+        <area target="_blank" alt="Neptun" title="Neptun" href="https://pl.wikipedia.org/wiki/Neptun_(pierwiastek)"
+            coords="374,500,426,553" shape="rect">
+
+        <area target="_blank" alt="Pluton" title="Pluton" href="https://pl.wikipedia.org/wiki/Pluton_(pierwiastek)"
+            coords="430,504,477,549" shape="rect">
+
+        <area target="_blank" alt="Ameryk" title="Ameryk" href="https://pl.wikipedia.org/wiki/Ameryk"
+            coords="483,500,535,552" shape="rect">
+
+        <area target="_blank" alt="Kiur" title="Kiur" href="https://pl.wikipedia.org/wiki/Kiur_(pierwiastek)"
+            coords="540,503,593,552" shape="rect">
+
+        <area target="_blank" alt="Berkel" title="Berkel" href="https://pl.wikipedia.org/wiki/Berkel"
+            coords="597,502,644,553" shape="rect">
+
+        <area target="_blank" alt="Kaliforn" title="Kaliforn" href="https://pl.wikipedia.org/wiki/Kaliforn"
+            coords="647,503,695,552" shape="rect">
+
+        <area target="_blank" alt="Einstein" title="Einstein"
+            href="https://pl.wikipedia.org/wiki/Einstein_(pierwiastek)" coords="701,503,754,549" shape="rect">
+
+        <area target="_blank" alt="Ferm" title="Ferm" href="https://pl.wikipedia.org/wiki/Ferm_(pierwiastek)"
+            coords="759,504,812,549" shape="rect">
+
+        <area target="_blank" alt="Mendelew" title="Mendelew" href="https://pl.wikipedia.org/wiki/Mendelew"
+            coords="815,504,862,548" shape="rect">
+
+        <area target="_blank" alt="Nobel" title="Nobel" href="https://pl.wikipedia.org/wiki/Nobel_(pierwiastek)"
+            coords="866,500,919,552" shape="rect">
+
+        <area target="_blank" alt="Lorens" title="Lorens" href="https://pl.wikipedia.org/wiki/Lorens"
+            coords="925,504,972,553" shape="rect">
+
+        <area target="_blank" alt="Rutherford" title="Rutherford"
+            href="https://pl.wikipedia.org/wiki/Rutherford_(pierwiastek)" coords="209,339,260,391" shape="rect">
+
+        <area target="_blank" alt="Dubn" title="Dubn" href="https://pl.wikipedia.org/wiki/Dubn" coords="263,339,316,388"
+            shape="rect">
+
+        <area target="_blank" alt="Seaborg" title="Seaborg" href="https://pl.wikipedia.org/wiki/Seaborg"
+            coords="319,339,369,390" shape="rect">
+
+        <area target="_blank" alt="Bohr" title="Bohr" href="https://pl.wikipedia.org/wiki/Bohr_(pierwiastek)"
+            coords="371,338,424,393" shape="rect">
+
+        <area target="_blank" alt="Has" title="Has" href="https://pl.wikipedia.org/wiki/Has" coords="430,340,480,389"
+            shape="rect">
+
+        <area target="_blank" alt="Meitner" title="Meitner" href="https://pl.wikipedia.org/wiki/Meitner"
+            coords="483,338,537,386" shape="rect">
+
+        <area target="_blank" alt="Darmsztadt" title="Darmsztadt" href="https://pl.wikipedia.org/wiki/Darmsztadt"
+            coords="538,340,593,389" shape="rect">
+
+        <area target="_blank" alt="Roentgen" title="Roentgen"
+            href="https://pl.wikipedia.org/wiki/Roentgen_(pierwiastek)" coords="597,339,646,389" shape="rect">
+
+        <area target="_blank" alt="Kopernik" title="Kopernik"
+            href="https://pl.wikipedia.org/wiki/Kopernik_(pierwiastek)" coords="650,340,697,388" shape="rect">
+
+        <area target="_blank" alt="Nihon" title="Nihon" href="https://pl.wikipedia.org/wiki/Nihon"
+            coords="704,336,756,391" shape="rect">
+
+        <area target="_blank" alt="Flerow" title="Flerow" href="https://pl.wikipedia.org/wiki/Flerow"
+            coords="760,339,806,394" shape="rect">
+
+        <area target="_blank" alt="Moskow" title="Moskow" href="https://pl.wikipedia.org/wiki/Moskow_(pierwiastek)"
+            coords="810,339,862,393" shape="rect">
+
+        <area target="_blank" alt="Liwermor" title="Liwermor" href="https://pl.wikipedia.org/wiki/Liwermor"
+            coords="870,339,921,389" shape="rect">
+
+        <area target="_blank" alt="Tenes" title="Tenes" href="https://pl.wikipedia.org/wiki/Tenes"
+            coords="926,342,976,390" shape="rect">
+
+        <area target="_blank" alt="Oganeson" title="Oganeson" href="https://pl.wikipedia.org/wiki/Oganeson"
+            coords="983,341,1030,390" shape="rect">
+    </map>
+
+    <p onclick="pokazzrodla()" id="pokaz">Pokaż źródła</p>
+    <div id="menu">
+        <div id="zamknij" onclick="schowaj()">X</div>
+        <p><br></p>
+        <p>Źródła:</p>
+        <ul>
+            <li>
+                Obrazek: Google Search
+            </li>
+            <li>
+                Strony internetowe poświęcone pierwiastkom: Wikipedia
+            </li>
+        </ul>
+
+
+    </div>
+
+    <script>
+        function pokazzrodla() {
+            var objekt = document.getElementById("menu");
+            objekt.style.left = "0";
+        }
+        function schowaj() {
+            document.getElementById("menu").style.left = "-23%";
+        }
+    </script>
+</body>
+
+</html>
